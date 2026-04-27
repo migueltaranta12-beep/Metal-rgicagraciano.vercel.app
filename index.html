@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metalúrgica Graciano | Neón Bio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --azul-neon: #00e5ff; /* El azul de su logo, pero neón */
+            --azul-oscuro: #006064;
+            --negro-industrial: #121212;
+            --blanco: #ffffff;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--negro-industrial);
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            color: var(--blanco);
+        }
+
+        .container {
+            width: 100%;
+            max-width: 400px;
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        /* Título Neón */
+        h1 {
+            font-size: 26px;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+            font-weight: 900;
+            color: #fff;
+            text-shadow: 
+                0 0 7px #fff,
+                0 0 10px #fff,
+                0 0 21px #fff,
+                0 0 42px var(--azul-neon),
+                0 0 82px var(--azul-neon),
+                0 0 92px var(--azul-neon),
+                0 0 102px var(--azul-neon),
+                0 0 151px var(--azul-neon);
+            letter-spacing: 2px;
+        }
+
+        .descripcion {
+            font-size: 14px;
+            color: #b0bec5;
+            margin-bottom: 35px;
+            line-height: 1.5;
+            letter-spacing: 1px;
+            padding: 0 10px;
+        }
+
+        /* Estilo general botones neón */
+        .btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: transparent;
+            text-decoration: none;
+            padding: 18px;
+            margin-bottom: 18px;
+            border-radius: 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid var(--azul-neon);
+            color: var(--azul-neon);
+            box-shadow: 0 0 10px rgba(0, 229, 255, 0.4);
+            transition: all 0.3s ease;
+        }
+
+        .btn i {
+            margin-right: 12px;
+            font-size: 20px;
+        }
+
+        .btn:hover {
+            background-color: var(--azul-neon);
+            color: var(--negro-industrial);
+            box-shadow: 0 0 30px var(--azul-neon), 0 0 10px var(--blanco);
+            transform: scale(1.02);
+        }
+
+        /* Botón WhatsApp Neón Verde */
+        .btn-wsapp {
+            color: #25D366;
+            border-color: #25D366;
+            box-shadow: 0 0 10px rgba(37, 211, 102, 0.4);
+        }
+
+        .btn-wsapp:hover {
+            background-color: #25D366;
+            color: white;
+            box-shadow: 0 0 30px #25D366;
+        }
+
+        /* Botón Ubicación Neón Rojo */
+        .btn-map {
+            color: #ff3d00;
+            border-color: #ff3d00;
+            box-shadow: 0 0 10px rgba(255, 61, 0, 0.4);
+        }
+
+        .btn-map:hover {
+            background-color: #ff3d00;
+            color: white;
+            box-shadow: 0 0 30px #ff3d00;
+        }
+
+        .footer {
+            margin-top: 40px;
+            font-size: 10px;
+            color: #546e7a;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    
+    <h1>GRACIANO</h1>
+    
+    <div class="descripcion">
+        Especialistas en Fuego 🔥 | Asadores | Parrillas | Discos.<br>
+        Córdoba | Envíos a todo el país.
+    </div>
+
+    <a href="https://wa.me/5493517918723?text=Hola%20como%20estas%2C%20queria%20preguntarte%20sobre%3A" class="btn btn-wsapp" target="_blank">
+        <i class="fab fa-whatsapp"></i> Consultar Precio
+    </a>
+
+    <a href="https://maps.app.goo.gl/FCNuoLiajUFH4JvE8" class="btn btn-map" target="_blank">
+        <i class="fas fa-map-marked-alt"></i> Ubicación Exacta
+    </a>
+
+    <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE3OTY3Mzg4MTUwMDY1MTE1?story_media_id=1996129142852149752_4842501228&igsh=MTFxbHFqbmI0Y2Ftdw==" class="btn" target="_blank">
+        <i class="fas fa-fire"></i> Asadores
+    </a>
+
+    <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MzA0NDkwNTQyMDU3NzYx?story_media_id=2173462776973045151_4842501228&igsh=enpvMHF3Z2I0Nmln" class="btn" target="_blank">
+        <i class="fas fa-home"></i> Casa
+    </a>
+
+    <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDA2NjQ0NzQwMjY5OTQ3?story_media_id=2453917130949902433_4842501228&igsh=MTJoYjcxOXV4bXZhcQ==" class="btn" target="_blank">
+        <i class="fas fa-plate-wheat"></i> Discos
+    </a>
+
+    <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDAwNTk0OTkxMDU2MjQ3?story_media_id=1908860880410629269_4842501228&igsh=b2xlcTU2Y2VnaXRp" class="btn" target="_blank">
+        <i class="fas fa-smog"></i> Fogoneros
+    </a>
+
+    <div class="footer">
+        METALÚRGICA GRACIANO © 2026
+    </div>
+</div>
+
+</body>
+</html>
